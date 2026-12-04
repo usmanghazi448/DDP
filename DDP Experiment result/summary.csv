@@ -1,0 +1,17 @@
+Model,Setting,MAE,RMSE,R2
+LightGBM,default,1.587 ± 0.157,3.033 ± 0.392,0.954 ± 0.007
+XGBoost,default,1.639 ± 0.161,3.141 ± 0.426,0.951 ± 0.008
+Random Forest,default,1.668 ± 0.172,3.178 ± 0.339,0.950 ± 0.004
+LightGBM,tuned,1.606 ± 0.184,3.020 ± 0.394,0.954 ± 0.006
+XGBoost,tuned,1.628 ± 0.172,3.082 ± 0.477,0.952 ± 0.009
+Random Forest,tuned,1.624 ± 0.182,3.110 ± 0.392,0.952 ± 0.006
+Random Forest,Random 5-fold,0.754 ± 0.020,1.696 ± 0.039,0.986 ± 0.001
+LightGBM,Random 5-fold,0.891 ± 0.021,1.771 ± 0.032,0.984 ± 0.001
+MLP (default),Random 5-fold,1.053 ± 0.022,2.017 ± 0.046,0.980 ± 0.001
+Random Forest,Server-wise 5-fold,1.668 ± 0.172,3.178 ± 0.339,0.950 ± 0.004
+LightGBM,Server-wise 5-fold,1.587 ± 0.157,3.033 ± 0.392,0.954 ± 0.007
+MLP (default),Server-wise 5-fold,1.963 ± 0.098,3.565 ± 0.413,0.936 ± 0.009
+Random Forest,Chronological 80/20,0.537 ± 0.000,1.328 ± 0.000,0.947 ± 0.000
+LightGBM,Chronological 80/20,0.619 ± 0.000,1.574 ± 0.000,0.926 ± 0.000
+MLP (default),Chronological 80/20,0.817 ± 0.000,2.197 ± 0.000,0.855 ± 0.000
+MLP (tuned),Server-wise 5-fold,1.848 ± 0.149,3.409 ± 0.553,0.941 ± 0.014
