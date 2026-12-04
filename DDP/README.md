@@ -1,6 +1,6 @@
 # Telemetry-Driven CPU Load Estimation with Tree Ensembles
 
-Code for the paper *"Telemetry-Driven CPU Load Estimation with Tree Ensembles: A Server-Wise and Chronological Evaluation on Data Center Traces"* (submitted to *Electronics*, MDPI).
+Code for the paper *"Telemetry-Driven CPU Load Estimation with Tree Ensembles: A Server-Wise and Chronological Evaluation on Data Center Traces"* (submitted to *IEEE Access*).
 
 ## Contents
 
